@@ -1,0 +1,17 @@
+{
+  "bs_call": 9.4134,
+  "bs_put": 6.458,
+  "put_call_parity_gap": 0.0,
+  "crr_500_steps_error": 0.00397,
+  "american_call_minus_european_call": 0.0,
+  "variance_reduction_factor_at_100k": {
+    "antithetic": 1.8,
+    "control": 5.9
+  },
+  "asian_call_price_200k_cv": 5.6321,
+  "asian_call_se_200k_cv": 0.000505,
+  "asian_variance_reduction_factor": 1335.3,
+  "geometric_asian_exact": 5.4353,
+  "max_abs_delta_error": 0.00135,
+  "implied_vol_max_error": 1.5e-10
+}

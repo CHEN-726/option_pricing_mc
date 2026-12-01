@@ -1,0 +1,5 @@
+method,call_price,std_error
+Black-Scholes (closed form),9.4134,0.0
+"CRR binomial, 500 steps",9.40944,0.0
+"Monte Carlo plain, 500k paths",9.41402,0.02
+"Monte Carlo control variate, 500k paths",9.41807,0.00821
